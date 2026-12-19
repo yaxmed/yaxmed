@@ -1,16 +1,24 @@
-## Hi there 👋
 
-<!--
-**yaxmed/yaxmed** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile!
+I am a Computer Science graduate with a Master's degree in Computer Science. I am interested in Data Entry, Data Management, Database Administration, and Web Development.
+I am passionate about accuracy, organization, problem-solving, and learning new technologies.
+💻 Skills & Technologies
+Microsoft Excel
+Microsoft Word
+Google Sheets
+SQL & Database Management
+HTML & CSS
+Web Development
+Data Entry & Data Organization
+Python (Currently Learning)
+🎯 Career Objective
+I am looking for remote opportunities in Data Entry, Data Management, and related computer-based jobs where I can contribute my skills, 
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+improve my experience, and deliver accurate results.
+📚 Currently Learning
+Python Programming
+Advanced Excel
+Data Analysis
+🤝 Let's Connect
+GitHub: Yaxmed
+Thank you for visiting my profile
